@@ -22,7 +22,22 @@
   <body>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: March 9, 2026</p>
+<section class="section" id="kvkk" lang="tr" style="overflow-wrap:anywhere;line-height:1.6">
+<h2>Türkiye · KVKK aydınlatma metni</h2>
+<p lang="en">For OneBag services under Turkish law, the data controller is Aycan Merve Güneş. Privacy contact and transfer information are provided below.</p>
+<p><strong>Veri sorumlusu</strong> Aycan Merve Güneş (OneBag). KVKK iletişimi <a href="mailto:amerve.eroglu@gmail.com">amerve.eroglu@gmail.com</a>.</p>
+<p>Uygulama, web sitesi ve destek kanalları üzerinden girdiğiniz bilgiler ile cihaz ve oturum kayıtları elektronik ortamda otomatik veya kısmen otomatik yollarla toplanır. Hesap ve özellik verileri seyahat planlarınızı, valiz ve eşya listelerinizi yönetmek, isteğe bağlı eşitlemeyi sağlamak için hizmet sözleşmesinin kurulması veya ifasıyla doğrudan bağlantılı ve gerekli olduğu ölçüde işlenir (m.5/2-c).</p>
+<details open><summary><strong>Hangi bilgi kime, neden iletilir?</strong></summary>
+<ul><li>Hesap açtığınızda veya bulutu kullandığınızda Supabase, oturum açma ve eşitleme için e-posta, kullanıcı kimliği ve ilgili bulut kayıtlarını işler. GitHub Pages, bu sayfayı sunmak için IP ve erişim bilgilerini işleyebilir.</li>
+<li>Abonelikte Apple veya Google satın alma işlemi için, RevenueCat üyelik hakkını doğrulamak için işlem ve abonelik tanımlayıcılarını işler.</li>
+<li>Bildirimler etkinleştirildiğinde Google Firebase bildirimleri ulaştırmak için cihaz bildirim anahtarını işler. Reklam gösterilen sürümlerde Google AdMob ve devreye giren AppLovin gibi reklam ortakları reklam sunumu ve ölçümü için IP, cihaz bilgisi ve reklam tanımlayıcılarını işleyebilir.</li>
+<li>Hata tespiti için Sentry cihaz modeli, sistem sürümü ve hata izini işleyebilir. Yerel modda belgeler cihazınızda kalır. Hesapla bulut eşitlemeyi kullanırsanız dosya, dosya adı ve tarih bilgileri cihazlar arasında erişim için Supabase Storage’a yüklenebilir.</li>
+<li>KVKK e-postaları Google Gmail üzerinden talebi incelemek ve yanıtlamak için alınır. Yetkili mercilere yalnızca yasal talebin gerektirdiği bilgiler iletilir.</li></ul></details>
+<p>Güvenlik ve hata giderme için haklarınızı zedelemeyen meşru menfaat (m.5/2-f), kanuni talepler için hukuki yükümlülük (m.5/2-ç), uyuşmazlıklar için hakkın tesisi, kullanılması veya korunması (m.5/2-e) esas alınır. İsteğe bağlı kişiselleştirme gibi açık rıza gerektiren işlemler m.5/1 kapsamındadır. Cihaz izni ve bu metni okumanız açık rıza yerine geçmez.</p>
+<p><strong>Yurt dışı</strong> Bu sağlayıcılar Türkiye dışında veri işleyebilir. ChatGPT üzerinden kullanılan ayrı hizmetin sunucusu DigitalOcean Frankfurt’tadır. KVKK m.9 kapsamında uygulanacak aktarım şartları sağlayıcı bazında değerlendirilmelidir. İmzalanmış bir KVKK standart sözleşmesi doğrulanmamıştır.</p>
+<p>Veriler işlem amacı ve zorunlu saklama süresiyle sınırlı tutulmalıdır. KVKK m.11 kapsamında işlenme durumunu, amacını, amaca uygun kullanımı ve alıcıları öğrenebilir, bilgi, düzeltme, koşulları varsa silme veya yok etme ve yapılan işlemin alıcılara bildirilmesini isteyebilir, münhasıran otomatik analizle aleyhinize çıkan sonuca itiraz edebilir ve hukuka aykırı işleme nedeniyle zararın giderilmesini talep edebilirsiniz.</p>
+<p><a href="https://www.tabserve.com.tr/basvuru.html">Başvuru yöntemleri ve form</a> üzerinden ilgili uygulamanın adını belirtin. Usulüne uygun talepler en geç 30 gün içinde yanıtlanır. Şifre veya kart bilgisi göndermeyin.</p></section>
+  <p class="updated">Last updated: December 18, 2026</p>
 
   <div class="summary">
     <strong>Summary:</strong> We only collect data necessary for app functionality and never sell your data. You have full control over your information and can delete it at any time directly within
@@ -42,7 +57,7 @@
     <tr><th>Data Type</th><th>Examples</th><th>Purpose</th><th>Storage</th></tr>
     <tr><td>Account data</td><td>Email address, hashed password</td><td>Authentication, account management</td><td>Supabase (optional sign-up)</td></tr>
     <tr><td>Trip data</td><td>Destination, dates, travel profile, packing items</td><td>Core app functionality</td><td>Device (Isar) + Supabase (if signed in)</td></tr>
-    <tr><td>Document metadata</td><td>File names, expiry dates, thumbnails</td><td>Document vault feature</td><td>Device only</td></tr>
+    <tr><td>Document metadata</td><td>File names, expiry dates, thumbnails</td><td>Document vault feature</td><td>Device, Supabase if synced</td></tr>
     <tr><td>Usage patterns</td><td>Forget scores, late-checked items</td><td>Smart packing suggestions</td><td>Device (Isar) + Supabase (if signed in)</td></tr>
     <tr><td>Notification preferences</td><td>Reminder schedule, quiet mode</td><td>Packing reminders</td><td>Device only</td></tr>
     <tr><td>Destination city name</td><td>e.g. "Barcelona"</td><td>Fetch representative cover photo via Pexels</td><td>Transmitted to our server function only; no personal identifiers
@@ -88,7 +103,7 @@
   </ul>
 
   <h3>Document Vault</h3>
-  <p>Documents stored in the vault remain on your device. They are not uploaded to cloud servers. Optional biometric lock (Face ID / fingerprint) adds an additional layer of protection.</p>
+  <p>Documents remain on your device in local mode. With account sync enabled, files and metadata may be uploaded to Supabase Storage for access across devices. Optional biometric lock (Face ID / fingerprint) adds an additional layer of protection.</p>
 
   <h3>Destination Cover Images</h3>
   <p>When you create a trip, the app sends only the destination city name to our server-side Edge Function (hosted on Supabase). This function queries the Pexels API on your behalf and returns a cover
@@ -191,7 +206,7 @@
   </ul>
 
   <h2>11. International Transfers</h2>
-  <p>If you use cloud sync, your data may be processed in the United States (AWS infrastructure used by Supabase). We rely on standard contractual clauses for EU/EEA data transfers.</p>
+  <p>If you use cloud sync, your data may be processed in the United States (AWS infrastructure used by Supabase).</p>
 
   <h2 id="chatgpt-app">OneBag app in ChatGPT</h2>
   <p>The OneBag app in ChatGPT (MCP server at mcp.onebag.tabserve.com.tr) is read-only. It receives only the parameters ChatGPT sends to its tools (airline names, trip length, climate, trip type) and returns airline baggage allowances and a packing list generated from those parameters.</p>
